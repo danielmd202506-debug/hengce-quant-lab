@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:36:31.882633+00:00",
+  "generated_at": "2026-11-30T05:21:00.424398+00:00",
   "frequency_minutes": 5,
   "strategy": "Backtrader MA5/MA20",
   "signals": {
@@ -12,26 +12,26 @@
       "won": 5,
       "lost": 20,
       "signal": "等待",
-      "fast_ma": 2.624,
-      "slow_ma": 2.7575,
+      "fast_ma": 2.634,
+      "slow_ma": 2.7495,
       "framework": "Backtrader",
       "code": "000965",
       "name": "天保基建",
       "type": "个股",
       "bars": 750,
-      "latest_date": "2026-11-27",
+      "latest_date": "2026-11-30",
       "commission": 8.6e-05,
       "timeframes": {
         "weekly": {
           "signal": "减仓/退出",
-          "fast_ma": 2.748,
-          "slow_ma": 3.1025,
+          "fast_ma": 2.718,
+          "slow_ma": 3.082,
           "bars": 260,
-          "latest_date": "2026-11-27",
-          "updated_at": "2026-11-28T00:36:27.460585+00:00"
+          "latest_date": "2026-11-30",
+          "updated_at": "2026-11-30T05:20:55.332685+00:00"
         }
       },
-      "updated_at": "2026-11-28T00:36:27.961410+00:00"
+      "updated_at": "2026-11-30T05:20:55.833476+00:00"
     },
     "159755": {
       "total_return": 4.16,
@@ -42,26 +42,26 @@
       "won": 8,
       "lost": 16,
       "signal": "等待",
-      "fast_ma": 0.6824,
-      "slow_ma": 0.7335,
+      "fast_ma": 0.6828,
+      "slow_ma": 0.7315,
       "framework": "Backtrader",
       "code": "159755",
       "name": "电池ETF广发",
       "type": "ETF",
       "bars": 750,
-      "latest_date": "2026-11-27",
+      "latest_date": "2026-11-30",
       "commission": 5e-05,
       "timeframes": {
         "weekly": {
           "signal": "减仓/退出",
-          "fast_ma": 0.7278,
-          "slow_ma": 0.8518,
+          "fast_ma": 0.7232,
+          "slow_ma": 0.8411,
           "bars": 260,
-          "latest_date": "2026-11-27",
-          "updated_at": "2026-11-28T00:36:29.410506+00:00"
+          "latest_date": "2026-11-30",
+          "updated_at": "2026-11-30T05:20:57.118995+00:00"
         }
       },
-      "updated_at": "2026-11-28T00:36:29.911348+00:00"
+      "updated_at": "2026-11-30T05:20:57.619795+00:00"
     },
     "159870": {
       "total_return": 16.73,
@@ -72,26 +72,26 @@
       "won": 8,
       "lost": 12,
       "signal": "等待",
-      "fast_ma": 0.6294,
-      "slow_ma": 0.6641,
+      "fast_ma": 0.6306,
+      "slow_ma": 0.6627,
       "framework": "Backtrader",
       "code": "159870",
       "name": "化工ETF鹏华",
       "type": "ETF",
       "bars": 750,
-      "latest_date": "2026-11-27",
+      "latest_date": "2026-11-30",
       "commission": 5e-05,
       "timeframes": {
         "weekly": {
           "signal": "减仓/退出",
-          "fast_ma": 0.661,
-          "slow_ma": 0.7427,
+          "fast_ma": 0.6568,
+          "slow_ma": 0.7376,
           "bars": 260,
-          "latest_date": "2026-11-27",
-          "updated_at": "2026-11-28T00:36:31.381775+00:00"
+          "latest_date": "2026-11-30",
+          "updated_at": "2026-11-30T05:20:59.923588+00:00"
         }
       },
-      "updated_at": "2026-11-28T00:36:31.882612+00:00"
+      "updated_at": "2026-11-30T05:21:00.424380+00:00"
     }
   },
   "errors": {}
