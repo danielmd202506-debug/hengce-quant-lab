@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:43:20.009247+00:00",
+  "generated_at": "2026-12-08T17:11:57.357219+00:00",
   "frequency_minutes": 5,
   "strategy": "Backtrader MA5/MA20",
   "signals": {
@@ -28,10 +28,10 @@
           "slow_ma": 3.0615,
           "bars": 260,
           "latest_date": "2026-12-08",
-          "updated_at": "2026-12-08T05:43:04.438580+00:00"
+          "updated_at": "2026-12-08T17:11:53.447053+00:00"
         }
       },
-      "updated_at": "2026-12-08T05:43:04.939387+00:00"
+      "updated_at": "2026-12-08T17:11:53.947869+00:00"
     },
     "159755": {
       "total_return": 4.16,
@@ -42,7 +42,7 @@
       "won": 8,
       "lost": 16,
       "signal": "减仓/退出",
-      "fast_ma": 0.6888,
+      "fast_ma": 0.689,
       "slow_ma": 0.7067,
       "framework": "Backtrader",
       "code": "159755",
@@ -54,14 +54,14 @@
       "timeframes": {
         "weekly": {
           "signal": "减仓/退出",
-          "fast_ma": 0.7176,
-          "slow_ma": 0.8397,
+          "fast_ma": 0.6968,
+          "slow_ma": 0.8277,
           "bars": 260,
-          "latest_date": "2026-12-04",
-          "updated_at": "2026-12-04T14:04:06.799088+00:00"
+          "latest_date": "2026-12-08",
+          "updated_at": "2026-12-08T17:11:55.130622+00:00"
         }
       },
-      "updated_at": "2026-12-08T05:43:14.418396+00:00"
+      "updated_at": "2026-12-08T17:11:55.631407+00:00"
     },
     "159870": {
       "total_return": 16.73,
@@ -72,7 +72,7 @@
       "won": 8,
       "lost": 12,
       "signal": "等待",
-      "fast_ma": 0.6434,
+      "fast_ma": 0.6432,
       "slow_ma": 0.6476,
       "framework": "Backtrader",
       "code": "159870",
@@ -84,17 +84,15 @@
       "timeframes": {
         "weekly": {
           "signal": "等待",
-          "fast_ma": 0.643,
-          "slow_ma": 0.7309,
+          "fast_ma": 0.6428,
+          "slow_ma": 0.7308,
           "bars": 260,
           "latest_date": "2026-12-08",
-          "updated_at": "2026-12-08T05:43:19.508443+00:00"
+          "updated_at": "2026-12-08T17:11:56.856411+00:00"
         }
       },
-      "updated_at": "2026-12-08T05:43:20.009230+00:00"
+      "updated_at": "2026-12-08T17:11:57.357199+00:00"
     }
   },
-  "errors": {
-    "159755:weekly": "Server disconnected without sending a response."
-  }
+  "errors": {}
 }
