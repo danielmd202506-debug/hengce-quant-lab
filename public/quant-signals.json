@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:25:04.806076+00:00",
+  "generated_at": "2026-12-10T05:50:59.418269+00:00",
   "frequency_minutes": 5,
   "strategy": "Backtrader MA5/MA20",
   "signals": {
@@ -11,15 +11,15 @@
       "trades": 25,
       "won": 5,
       "lost": 20,
-      "signal": "减仓/退出",
-      "fast_ma": 2.644,
-      "slow_ma": 2.6785,
+      "signal": "等待",
+      "fast_ma": 2.65,
+      "slow_ma": 2.671,
       "framework": "Backtrader",
       "code": "000965",
       "name": "天保基建",
       "type": "个股",
       "bars": 750,
-      "latest_date": "2026-12-09",
+      "latest_date": "2026-12-10",
       "commission": 8.6e-05,
       "timeframes": {
         "weekly": {
@@ -31,7 +31,7 @@
           "updated_at": "2026-12-09T15:24:59.530064+00:00"
         }
       },
-      "updated_at": "2026-12-09T15:25:00.030947+00:00"
+      "updated_at": "2026-12-10T05:50:42.905285+00:00"
     },
     "159755": {
       "total_return": 4.16,
@@ -94,5 +94,9 @@
       "updated_at": "2026-12-09T15:25:04.806059+00:00"
     }
   },
-  "errors": {}
+  "errors": {
+    "000965:weekly": "Server disconnected without sending a response.",
+    "159755": "Server disconnected without sending a response.",
+    "159870": "Server disconnected without sending a response."
+  }
 }
