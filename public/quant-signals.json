@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:00:13.074388+00:00",
+  "generated_at": "2026-12-14T11:43:27.304398+00:00",
   "frequency_minutes": 5,
   "strategy": "Backtrader MA5/MA20",
   "signals": {
@@ -94,5 +94,9 @@
       "updated_at": "2026-12-12T04:00:13.074367+00:00"
     }
   },
-  "errors": {}
+  "errors": {
+    "000965": "Server disconnected without sending a response.",
+    "159755": "Server disconnected without sending a response.",
+    "159870": "Server disconnected without sending a response."
+  }
 }
