@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T15:17:11.484311+00:00",
+  "generated_at": "2026-12-16T22:39:19.665110+00:00",
   "frequency_minutes": 5,
   "strategy": "Backtrader MA5/MA20",
   "signals": {
     "000965": {
-      "total_return": -40.44,
-      "annual_return": -12.7,
-      "max_drawdown": 52.24,
-      "sharpe": -1.35,
+      "total_return": -40.8,
+      "annual_return": -12.81,
+      "max_drawdown": 52.41,
+      "sharpe": -1.34,
       "trades": 25,
       "won": 5,
       "lost": 20,
       "signal": "等待",
-      "fast_ma": 2.704,
-      "slow_ma": 2.6605,
+      "fast_ma": 2.702,
+      "slow_ma": 2.66,
       "framework": "Backtrader",
       "code": "000965",
       "name": "天保基建",
@@ -24,14 +24,14 @@
       "timeframes": {
         "weekly": {
           "signal": "等待",
-          "fast_ma": 2.646,
-          "slow_ma": 3.039,
+          "fast_ma": 2.644,
+          "slow_ma": 3.0385,
           "bars": 260,
           "latest_date": "2026-12-16",
-          "updated_at": "2026-12-16T04:03:04.893428+00:00"
+          "updated_at": "2026-12-16T22:39:15.875024+00:00"
         }
       },
-      "updated_at": "2026-12-16T04:03:05.394077+00:00"
+      "updated_at": "2026-12-16T22:39:16.375795+00:00"
     },
     "159755": {
       "total_return": 4.16,
@@ -42,8 +42,8 @@
       "won": 8,
       "lost": 16,
       "signal": "等待",
-      "fast_ma": 0.6906,
-      "slow_ma": 0.6911,
+      "fast_ma": 0.6904,
+      "slow_ma": 0.691,
       "framework": "Backtrader",
       "code": "159755",
       "name": "电池ETF广发",
@@ -54,26 +54,26 @@
       "timeframes": {
         "weekly": {
           "signal": "等待",
-          "fast_ma": 0.69,
+          "fast_ma": 0.6898,
           "slow_ma": 0.8155,
           "bars": 260,
           "latest_date": "2026-12-16",
-          "updated_at": "2026-12-16T04:03:13.929994+00:00"
+          "updated_at": "2026-12-16T22:39:17.563094+00:00"
         }
       },
-      "updated_at": "2026-12-16T04:03:14.430664+00:00"
+      "updated_at": "2026-12-16T22:39:18.063648+00:00"
     },
     "159870": {
-      "total_return": 18.46,
-      "annual_return": 6.4,
+      "total_return": 17.74,
+      "annual_return": 6.14,
       "max_drawdown": 22.94,
-      "sharpe": 0.35,
+      "sharpe": 0.34,
       "trades": 20,
       "won": 8,
       "lost": 12,
       "signal": "持有/观察买入",
-      "fast_ma": 0.6592,
-      "slow_ma": 0.645,
+      "fast_ma": 0.6582,
+      "slow_ma": 0.6447,
       "framework": "Backtrader",
       "code": "159870",
       "name": "化工ETF鹏华",
@@ -84,19 +84,15 @@
       "timeframes": {
         "weekly": {
           "signal": "等待",
-          "fast_ma": 0.6436,
-          "slow_ma": 0.731,
+          "fast_ma": 0.6434,
+          "slow_ma": 0.725,
           "bars": 260,
-          "latest_date": "2026-12-11",
-          "updated_at": "2026-12-12T04:00:12.573520+00:00"
+          "latest_date": "2026-12-16",
+          "updated_at": "2026-12-16T22:39:19.164303+00:00"
         }
       },
-      "updated_at": "2026-12-16T04:03:21.472525+00:00"
+      "updated_at": "2026-12-16T22:39:19.665092+00:00"
     }
   },
-  "errors": {
-    "000965": "Server disconnected without sending a response.",
-    "159755": "Server disconnected without sending a response.",
-    "159870": "Server disconnected without sending a response."
-  }
+  "errors": {}
 }
