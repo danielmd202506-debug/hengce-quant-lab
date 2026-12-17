@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:56:09.588285+00:00",
+  "generated_at": "2026-12-17T15:31:57.831353+00:00",
   "frequency_minutes": 5,
   "strategy": "Backtrader MA5/MA20",
   "signals": {
@@ -28,10 +28,10 @@
           "slow_ma": 3.04,
           "bars": 260,
           "latest_date": "2026-12-17",
-          "updated_at": "2026-12-17T08:55:56.183488+00:00"
+          "updated_at": "2026-12-17T15:31:52.928477+00:00"
         }
       },
-      "updated_at": "2026-12-17T08:55:56.684304+00:00"
+      "updated_at": "2026-12-17T15:31:53.429286+00:00"
     },
     "159755": {
       "total_return": 4.16,
@@ -58,10 +58,10 @@
           "slow_ma": 0.8153,
           "bars": 260,
           "latest_date": "2026-12-17",
-          "updated_at": "2026-12-17T08:55:58.903168+00:00"
+          "updated_at": "2026-12-17T15:31:55.113023+00:00"
         }
       },
-      "updated_at": "2026-12-17T08:55:59.403960+00:00"
+      "updated_at": "2026-12-17T15:31:55.613853+00:00"
     },
     "159870": {
       "total_return": 17.01,
@@ -84,17 +84,15 @@
       "timeframes": {
         "weekly": {
           "signal": "等待",
-          "fast_ma": 0.6436,
-          "slow_ma": 0.725,
+          "fast_ma": 0.6424,
+          "slow_ma": 0.7247,
           "bars": 260,
           "latest_date": "2026-12-17",
-          "updated_at": "2026-12-17T02:47:41.992105+00:00"
+          "updated_at": "2026-12-17T15:31:57.330563+00:00"
         }
       },
-      "updated_at": "2026-12-17T08:56:09.588265+00:00"
+      "updated_at": "2026-12-17T15:31:57.831338+00:00"
     }
   },
-  "errors": {
-    "159870:weekly": "Server disconnected without sending a response."
-  }
+  "errors": {}
 }
