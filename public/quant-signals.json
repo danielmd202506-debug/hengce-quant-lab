@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T08:30:59.597548+00:00",
+  "generated_at": "2026-12-18T15:15:16.245120+00:00",
   "frequency_minutes": 5,
   "strategy": "Backtrader MA5/MA20",
   "signals": {
     "000965": {
-      "total_return": -40.44,
-      "annual_return": -12.7,
-      "max_drawdown": 52.41,
-      "sharpe": -1.35,
+      "total_return": -41.15,
+      "annual_return": -12.91,
+      "max_drawdown": 52.59,
+      "sharpe": -1.33,
       "trades": 25,
       "won": 5,
       "lost": 20,
       "signal": "等待",
-      "fast_ma": 2.688,
-      "slow_ma": 2.6655,
+      "fast_ma": 2.684,
+      "slow_ma": 2.6645,
       "framework": "Backtrader",
       "code": "000965",
       "name": "天保基建",
@@ -24,26 +24,26 @@
       "timeframes": {
         "weekly": {
           "signal": "等待",
-          "fast_ma": 2.646,
-          "slow_ma": 3.039,
+          "fast_ma": 2.642,
+          "slow_ma": 3.038,
           "bars": 260,
           "latest_date": "2026-12-18",
-          "updated_at": "2026-12-18T02:23:18.949933+00:00"
+          "updated_at": "2026-12-18T15:14:55.967022+00:00"
         }
       },
-      "updated_at": "2026-12-18T02:23:19.450699+00:00"
+      "updated_at": "2026-12-18T15:14:56.467819+00:00"
     },
     "159755": {
-      "total_return": 3.47,
-      "annual_return": 1.17,
-      "max_drawdown": 36.9,
-      "sharpe": 0.15,
+      "total_return": 2.23,
+      "annual_return": 0.75,
+      "max_drawdown": 37.68,
+      "sharpe": 0.13,
       "trades": 24,
       "won": 8,
       "lost": 16,
       "signal": "等待",
-      "fast_ma": 0.6964,
-      "slow_ma": 0.6903,
+      "fast_ma": 0.6946,
+      "slow_ma": 0.6898,
       "framework": "Backtrader",
       "code": "159755",
       "name": "电池ETF广发",
@@ -53,15 +53,15 @@
       "commission": 5e-05,
       "timeframes": {
         "weekly": {
-          "signal": "等待",
-          "fast_ma": 0.689,
-          "slow_ma": 0.8153,
+          "signal": "减仓/退出",
+          "fast_ma": 0.6872,
+          "slow_ma": 0.8149,
           "bars": 260,
           "latest_date": "2026-12-18",
-          "updated_at": "2026-12-18T02:23:21.478023+00:00"
+          "updated_at": "2026-12-18T15:14:58.380478+00:00"
         }
       },
-      "updated_at": "2026-12-18T02:23:21.978848+00:00"
+      "updated_at": "2026-12-18T15:14:58.881289+00:00"
     },
     "159870": {
       "total_return": 17.01,
@@ -95,8 +95,6 @@
     }
   },
   "errors": {
-    "000965": "Server disconnected without sending a response.",
-    "159755": "Server disconnected without sending a response.",
     "159870": "Server disconnected without sending a response."
   }
 }
