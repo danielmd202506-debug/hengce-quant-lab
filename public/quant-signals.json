@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:00:41.019858+00:00",
+  "generated_at": "2026-12-25T23:22:17.490892+00:00",
   "frequency_minutes": 5,
   "strategy": "Backtrader MA5/MA20",
   "signals": {
@@ -28,10 +28,10 @@
           "slow_ma": 3.008,
           "bars": 260,
           "latest_date": "2026-12-25",
-          "updated_at": "2026-12-25T12:41:10.101035+00:00"
+          "updated_at": "2026-12-25T23:22:12.889370+00:00"
         }
       },
-      "updated_at": "2026-12-25T12:41:10.601914+00:00"
+      "updated_at": "2026-12-25T23:22:13.390189+00:00"
     },
     "159755": {
       "total_return": 2.09,
@@ -58,10 +58,10 @@
           "slow_ma": 0.8003,
           "bars": 260,
           "latest_date": "2026-12-25",
-          "updated_at": "2026-12-25T12:41:13.324739+00:00"
+          "updated_at": "2026-12-25T23:22:14.903826+00:00"
         }
       },
-      "updated_at": "2026-12-25T12:41:13.825541+00:00"
+      "updated_at": "2026-12-25T23:22:15.404618+00:00"
     },
     "159870": {
       "total_return": 15.7,
@@ -88,15 +88,11 @@
           "slow_ma": 0.7158,
           "bars": 260,
           "latest_date": "2026-12-25",
-          "updated_at": "2026-12-25T12:41:19.425617+00:00"
+          "updated_at": "2026-12-25T23:22:16.990054+00:00"
         }
       },
-      "updated_at": "2026-12-25T12:41:19.926467+00:00"
+      "updated_at": "2026-12-25T23:22:17.490875+00:00"
     }
   },
-  "errors": {
-    "000965": "Server disconnected without sending a response.",
-    "159755": "Server disconnected without sending a response.",
-    "159870": "Server disconnected without sending a response."
-  }
+  "errors": {}
 }
