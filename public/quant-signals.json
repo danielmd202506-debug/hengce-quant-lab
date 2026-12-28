@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:59:43.667030+00:00",
+  "generated_at": "2026-12-28T12:52:35.858965+00:00",
   "frequency_minutes": 5,
   "strategy": "Backtrader MA5/MA20",
   "signals": {
@@ -12,8 +12,8 @@
       "won": 5,
       "lost": 21,
       "signal": "减仓/退出",
-      "fast_ma": 2.574,
-      "slow_ma": 2.6515,
+      "fast_ma": 2.578,
+      "slow_ma": 2.6525,
       "framework": "Backtrader",
       "code": "000965",
       "name": "天保基建",
@@ -24,14 +24,14 @@
       "timeframes": {
         "weekly": {
           "signal": "减仓/退出",
-          "fast_ma": 2.594,
-          "slow_ma": 2.9765,
+          "fast_ma": 2.598,
+          "slow_ma": 2.9775,
           "bars": 260,
           "latest_date": "2026-12-28",
-          "updated_at": "2026-12-28T03:59:35.925016+00:00"
+          "updated_at": "2026-12-28T12:52:30.914201+00:00"
         }
       },
-      "updated_at": "2026-12-28T03:59:36.425777+00:00"
+      "updated_at": "2026-12-28T12:52:31.414981+00:00"
     },
     "159755": {
       "total_return": 2.09,
@@ -42,7 +42,7 @@
       "won": 8,
       "lost": 17,
       "signal": "减仓/退出",
-      "fast_ma": 0.686,
+      "fast_ma": 0.6862,
       "slow_ma": 0.6902,
       "framework": "Backtrader",
       "code": "159755",
@@ -54,26 +54,26 @@
       "timeframes": {
         "weekly": {
           "signal": "减仓/退出",
-          "fast_ma": 0.682,
+          "fast_ma": 0.6822,
           "slow_ma": 0.7854,
           "bars": 260,
           "latest_date": "2026-12-28",
-          "updated_at": "2026-12-28T03:59:38.361301+00:00"
+          "updated_at": "2026-12-28T12:52:33.138088+00:00"
         }
       },
-      "updated_at": "2026-12-28T03:59:38.862068+00:00"
+      "updated_at": "2026-12-28T12:52:33.638854+00:00"
     },
     "159870": {
-      "total_return": 15.4,
-      "annual_return": 5.31,
-      "max_drawdown": 23.95,
-      "sharpe": 0.3,
+      "total_return": 15.7,
+      "annual_return": 5.42,
+      "max_drawdown": 23.73,
+      "sharpe": 0.31,
       "trades": 20,
       "won": 8,
       "lost": 12,
       "signal": "减仓/退出",
-      "fast_ma": 0.6504,
-      "slow_ma": 0.6517,
+      "fast_ma": 0.6508,
+      "slow_ma": 0.6518,
       "framework": "Backtrader",
       "code": "159870",
       "name": "化工ETF鹏华",
@@ -83,15 +83,15 @@
       "commission": 5e-05,
       "timeframes": {
         "weekly": {
-          "signal": "减仓/退出",
-          "fast_ma": 0.6456,
-          "slow_ma": 0.7079,
+          "signal": "等待",
+          "fast_ma": 0.646,
+          "slow_ma": 0.708,
           "bars": 260,
           "latest_date": "2026-12-28",
-          "updated_at": "2026-12-28T03:59:43.166223+00:00"
+          "updated_at": "2026-12-28T12:52:35.358165+00:00"
         }
       },
-      "updated_at": "2026-12-28T03:59:43.667011+00:00"
+      "updated_at": "2026-12-28T12:52:35.858944+00:00"
     }
   },
   "errors": {}
